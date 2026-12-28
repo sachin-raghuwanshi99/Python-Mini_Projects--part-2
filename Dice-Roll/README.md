@@ -22,7 +22,7 @@ A simple Python-based dice guessing game where players guess a number between 1 
 1. Clone this repository:
 
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/sachin-raghuwanshi99/Python-Mini_Projects--part-2/tree/main/Dice-Roll
    ```
 
 2. Navigate to the project directory:
